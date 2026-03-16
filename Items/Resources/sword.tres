@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://da3h11160epia"]
+
+[ext_resource type="Script" uid="uid://bbs7u0qwya8of" path="res://Items/Classes/weaponData.gd" id="1_m3agm"]
+
+[resource]
+script = ExtResource("1_m3agm")
+damage = 10
+durability = 100
+name = "Sword"
+description = "A plain sword made of mundane steel"
+max_stack = 1
+metadata/_custom_type_script = "uid://bbs7u0qwya8of"

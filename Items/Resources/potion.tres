@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ConsumableData" format=3 uid="uid://bbppntsjsmc6s"]
+
+[ext_resource type="Script" uid="uid://b4uolwxsydqdv" path="res://Items/Classes/consumableData.gd" id="1_uq6ud"]
+
+[resource]
+script = ExtResource("1_uq6ud")
+potency = 10
+name = "Potion"
+description = "A small bottle of liquid, recovers 10 health"
+max_stack = 10
+metadata/_custom_type_script = "uid://b4uolwxsydqdv"

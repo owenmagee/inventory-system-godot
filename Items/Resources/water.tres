@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ConsumableData" format=3 uid="uid://c2wkf1ikfi05h"]
+
+[ext_resource type="Script" uid="uid://b4uolwxsydqdv" path="res://Items/Classes/consumableData.gd" id="1_36oj2"]
+
+[resource]
+script = ExtResource("1_36oj2")
+potency = 8
+type = 2
+name = "Water"
+description = "A bottle of water, refreshing"
+max_stack = 10
+metadata/_custom_type_script = "uid://b4uolwxsydqdv"

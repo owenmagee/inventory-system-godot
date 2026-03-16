@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://bfqqn52nq4f4r"]
+
+[ext_resource type="Script" uid="uid://dc8ddjv4wj6n" path="res://Scripts/button_manager.gd" id="1_pohso"]
+[ext_resource type="Script" uid="uid://bx5xkd2ekr8pn" path="res://Scripts/inventory.gd" id="2_psafj"]
+
+[node name="Node2D" type="Node2D" unique_id=118215567]
+script = ExtResource("1_pohso")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1397633701]
+offset_left = 24.0
+offset_top = 28.0
+offset_right = 364.0
+offset_bottom = 628.0
+
+[node name="ColorRect" type="ColorRect" parent="RichTextLabel" unique_id=1354304072]
+layout_mode = 0
+offset_right = 340.0
+offset_bottom = 600.0
+color = Color(0, 0, 0, 0.45490196)
+
+[node name="AddPotionButton" type="Button" parent="." unique_id=1239754407]
+offset_left = 387.0
+offset_top = 25.0
+offset_right = 608.0
+offset_bottom = 140.0
+text = "Add Potion"
+
+[node name="RemovePotionButton" type="Button" parent="." unique_id=1416043072]
+offset_left = 619.0
+offset_top = 25.0
+offset_right = 840.0
+offset_bottom = 140.0
+text = "Remove Potion"
+
+[node name="AddWaterButton" type="Button" parent="." unique_id=58006968]
+offset_left = 387.0
+offset_top = 160.0
+offset_right = 608.0
+offset_bottom = 275.0
+text = "Add Water"
+
+[node name="RemoveWaterButton" type="Button" parent="." unique_id=557327172]
+offset_left = 619.0
+offset_top = 160.0
+offset_right = 840.0
+offset_bottom = 275.0
+text = "Remove Water"
+
+[node name="AddSwordButton" type="Button" parent="." unique_id=1688188113]
+offset_left = 387.0
+offset_top = 295.0
+offset_right = 608.0
+offset_bottom = 410.0
+text = "Add Sword"
+
+[node name="RemoveSwordButton" type="Button" parent="." unique_id=701213461]
+offset_left = 619.0
+offset_top = 295.0
+offset_right = 840.0
+offset_bottom = 410.0
+text = "Remove Sword"
+
+[node name="AddHammerButton" type="Button" parent="." unique_id=2030527027]
+offset_left = 387.0
+offset_top = 430.0
+offset_right = 608.0
+offset_bottom = 545.0
+text = "Add Hammer"
+
+[node name="RemoveHammerButton" type="Button" parent="." unique_id=1097766431]
+offset_left = 619.0
+offset_top = 430.0
+offset_right = 840.0
+offset_bottom = 545.0
+text = "Remove Hammer"
+
+[node name="Inventory" type="Node" parent="." unique_id=649818438]
+script = ExtResource("2_psafj")
+
+[connection signal="pressed" from="AddPotionButton" to="." method="_on_add_potion_button_pressed"]
+[connection signal="pressed" from="RemovePotionButton" to="." method="_on_remove_potion_button_pressed"]
+[connection signal="pressed" from="AddWaterButton" to="." method="_on_add_water_button_pressed"]
+[connection signal="pressed" from="RemoveWaterButton" to="." method="_on_remove_water_button_pressed"]
+[connection signal="pressed" from="AddSwordButton" to="." method="_on_add_sword_button_pressed"]
+[connection signal="pressed" from="RemoveSwordButton" to="." method="_on_remove_sword_button_pressed"]
+[connection signal="pressed" from="AddHammerButton" to="." method="_on_add_hammer_button_pressed"]
+[connection signal="pressed" from="RemoveHammerButton" to="." method="_on_remove_hammer_button_pressed"]
+[connection signal="inventory_updated" from="Inventory" to="." method="make_list"]
